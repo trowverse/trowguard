@@ -1,0 +1,44 @@
+name: Lapor bug
+description: Ada yang salah atau tidak jalan
+title: "Bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Laporan ini bisa dibaca semua orang. Tutupi nama pengguna, nama laptop, dan data pribadi di gambar.
+  - type: input
+    id: versi
+    attributes:
+      label: Versi TROWGUARD
+      description: Ada di bagian bawah halaman Pengaturan.
+      placeholder: 2.0.0
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: ["Windows 11", "Windows 10"]
+    validations:
+      required: true
+  - type: textarea
+    id: kejadian
+    attributes:
+      label: Apa yang terjadi?
+      description: Ceritakan yang kamu klik dan yang muncul sesudahnya.
+    validations:
+      required: true
+  - type: textarea
+    id: harusnya
+    attributes:
+      label: Harusnya bagaimana?
+  - type: input
+    id: ram
+    attributes:
+      label: RAM laptop
+      placeholder: 8 GB
+  - type: textarea
+    id: berhenti
+    attributes:
+      label: Isi berhenti-mendadak.txt (kalau TROWGUARD berhenti sendiri)
+      description: "Tempel %LOCALAPPDATA%\\TROWGUARD di kolom alamat File Explorer untuk menemukan filenya. Baca dulu isinya dan hapus nama pengguna atau data pribadi sebelum ditempel di sini, karena laporan ini bisa dibaca semua orang."

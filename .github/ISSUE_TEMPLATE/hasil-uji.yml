@@ -1,0 +1,29 @@
+name: Hasil uji di laptop lain
+description: Ceritakan bagaimana TROWGUARD jalan di laptopmu
+title: "Hasil uji: "
+body:
+  - type: markdown
+    attributes:
+      value: Laporan ini bisa dibaca semua orang. Tutupi nama pengguna, nama laptop, dan data pribadi di gambar.
+  - type: input
+    id: versi
+    attributes:
+      label: Versi TROWGUARD
+      description: Ada di bagian bawah halaman Pengaturan.
+      placeholder: 2.0.0
+    validations:
+      required: true
+  - type: input
+    id: laptop
+    attributes:
+      label: Prosesor, RAM, dan versi Windows
+      description: Lihat di menu Laptop.
+      placeholder: Ryzen 5 5500U, RAM 8 GB, Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: hasil
+    attributes:
+      label: Dipakai untuk apa, dan hasilnya bagaimana?
+    validations:
+      required: true
